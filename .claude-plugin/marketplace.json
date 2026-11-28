@@ -30,16 +30,6 @@
       ]
     },
     {
-      "name": "MCPServerKit",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/nikolainobadi/MCPServerKit.git",
-        "path": "Skills/MCPServerKit",
-        "ref": "0.1.2"
-      },
-      "description": "MCPServerKit Swift API reference and capability generator for building MCP servers. USE WHEN using MCPServerKit, LocalMCPServer, MCP server implementations, MCP tools, MCP resources, MCP prompts, reviewing existing MCP server code, OR adding new MCP tools, read capabilities, write capabilities, resource-backed capabilities to a Swift MCP server."
-    },
-    {
       "name": "nn-architecture",
       "source": {
         "source": "git-subdir",
