@@ -158,6 +158,16 @@
         "ref": "4.2.4"
       },
       "description": "NnSwiftUIKit Swift API reference — reusable SwiftUI components, error handling, font system, and view modifiers for iOS/macOS/watchOS."
+    },
+    {
+      "name": "nn-credential-kit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nikolainobadi/NnCredentialKit.git",
+        "path": "Skills/nn-credential-kit",
+        "ref": "3.3.2"
+      },
+      "description": "NnCredentialKit Swift API reference for iOS authentication workflows with Firebase integration"
     }
   ]
 }
