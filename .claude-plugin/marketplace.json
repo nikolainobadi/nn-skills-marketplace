@@ -158,6 +158,16 @@
         "ref": "2.3.2"
       },
       "description": "NnTestKit testing plugin — NnTestKit API reference and NnTestKit leak-tracking conventions."
+    },
+    {
+      "name": "nn-git-kit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nikolainobadi/NnGitKit.git",
+        "path": "Skills/nn-git-kit",
+        "ref": "1.1.1"
+      },
+      "description": "NnGitKit Swift API reference for typed git and gh commands, GitClient and GitHubClient, consumer-supplied command runners, and MockGitCommandRunner / RecordingGitCommandRunner testing utilities."
     }
   ]
 }
