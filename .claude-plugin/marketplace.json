@@ -158,6 +158,16 @@
         "ref": "3.3.2"
       },
       "description": "NnCredentialKit Swift API reference for iOS authentication workflows with Firebase integration"
+    },
+    {
+      "name": "nn-version-kit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nikolainobadi/NnVersionKit.git",
+        "path": "Skills/nn-version-kit",
+        "ref": "2.0.3"
+      },
+      "description": "NnVersionKit Swift API reference for app version checking and update prompts. USE WHEN checking app version, forced update UI, checkingAppVersion view modifier, VersionUpdatePolicy, forcing updates by version range, update available status, VersionUpdateStatus, onStatus callback, UI test version seeding, StaticVersionLoader, VersionLoader, AppStoreVersionLoader, DeviceBundleVersionLoader, VersionNumber comparison, App Store version lookup, VersionKitError."
     }
   ]
 }
