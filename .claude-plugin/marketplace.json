@@ -158,6 +158,16 @@
         "ref": "0.1.3"
       },
       "description": "MCPServerKit Swift API reference for building MCP servers: LocalMCPServer, feature modules and capabilities, tool descriptors and handlers, schemas, tool errors, resources, and prompts. Server structure and scaffolding belong to nn-mcp-architecture."
+    },
+    {
+      "name": "nn-test-kit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nikolainobadi/NnTestKit.git",
+        "path": "Skills/nn-test-kit",
+        "ref": "2.3.2"
+      },
+      "description": "NnTestKit testing plugin — NnTestKit API reference and NnTestKit leak-tracking conventions."
     }
   ]
 }
