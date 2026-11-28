@@ -60,16 +60,6 @@
       "description": "Architecture reference for Swift MCP servers built on MCPServerKit: the entry point and startup rules, the feature and capability layout, the protocol and backend behind each tool handler, tool error translation, per-tool annotations, and workflows for creating a server and adding capabilities."
     },
     {
-      "name": "NnGoogleAdsKit",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/nikolainobadi/NnGoogleAdsKit.git",
-        "path": "Skills/NnGoogleAdsKit",
-        "ref": "0.9.1"
-      },
-      "description": "NnGoogleAdsKit Swift API reference for Google App Open Ads integration in SwiftUI."
-    },
-    {
       "name": "NnGitKit",
       "source": {
         "source": "git-subdir",
