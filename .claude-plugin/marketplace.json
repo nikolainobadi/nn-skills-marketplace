@@ -158,6 +158,16 @@
         "ref": "1.1.1"
       },
       "description": "NnGitKit Swift API reference for typed git and gh commands, GitClient and GitHubClient, consumer-supplied command runners, and MockGitCommandRunner / RecordingGitCommandRunner testing utilities."
+    },
+    {
+      "name": "nn-reminder-kit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nikolainobadi/NnReminderKit.git",
+        "path": "Skills/nn-reminder-kit",
+        "ref": "1.5.3"
+      },
+      "description": "NnReminderKit Swift API reference for local notification scheduling and management on Apple platforms."
     }
   ]
 }
