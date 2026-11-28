@@ -7,16 +7,6 @@
   },
   "plugins": [
     {
-      "name": "NnReminderKit",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/nikolainobadi/NnReminderKit.git",
-        "path": "Skills/NnReminderKit",
-        "ref": "1.5.2"
-      },
-      "description": "NnReminderKit Swift API reference for local notification scheduling and management on Apple platforms."
-    },
-    {
       "name": "nn-cli-architecture",
       "source": {
         "source": "git-subdir",
