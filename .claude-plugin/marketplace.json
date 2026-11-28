@@ -158,6 +158,16 @@
         "ref": "2.0.3"
       },
       "description": "NnVersionKit Swift API reference for app version checking and update prompts. USE WHEN checking app version, forced update UI, checkingAppVersion view modifier, VersionUpdatePolicy, forcing updates by version range, update available status, VersionUpdateStatus, onStatus callback, UI test version seeding, StaticVersionLoader, VersionLoader, AppStoreVersionLoader, DeviceBundleVersionLoader, VersionNumber comparison, App Store version lookup, VersionKitError."
+    },
+    {
+      "name": "nn-google-ads-kit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nikolainobadi/NnGoogleAdsKit.git",
+        "path": "Skills/nn-google-ads-kit",
+        "ref": "0.9.2"
+      },
+      "description": "NnGoogleAdsKit Swift API reference for Google App Open Ads integration in SwiftUI."
     }
   ]
 }
