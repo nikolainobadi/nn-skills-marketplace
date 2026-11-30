@@ -142,7 +142,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/nnscaffold-releases.git",
         "path": "Skills/nn-scaffold",
-        "ref": "0.22.1"
+        "ref": "0.22.2"
       },
       "description": "Reference for running the nnscaffold CLI: every command's arguments and flags, the --spec JSON formats, which folder to run each command from, and what each command writes and prints."
     }
