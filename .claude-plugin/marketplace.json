@@ -145,6 +145,16 @@
         "ref": "0.22.4"
       },
       "description": "Reference for running the nnscaffold CLI: every command's arguments and flags, the --spec JSON formats, which folder to run each command from, and what each command writes and prints."
+    },
+    {
+      "name": "nn-git",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nikolainobadi/nngit-releases.git",
+        "path": "Skills/nn-git",
+        "ref": "0.3.0"
+      },
+      "description": "Reference for running the nngit CLI, covering each command's arguments and flags, the questions it asks and the flags that answer them, what it changes in git and on GitHub, and when it stops. Use when running, choosing, or troubleshooting an nngit command."
     }
   ]
 }
