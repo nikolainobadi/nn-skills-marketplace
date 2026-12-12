@@ -22,7 +22,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/NnFileKit.git",
         "path": "Skills/nn-file-kit",
-        "ref": "0.11.0"
+        "ref": "0.12.0"
       },
       "description": "NnFileKit Swift API reference for file system access from Swift — protocol-based FileSystem/Directory design with a FileManager-backed DefaultFileSystem and MockFileSystem/MockDirectory testing utilities."
     },
