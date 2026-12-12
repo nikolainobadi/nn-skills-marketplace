@@ -42,7 +42,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/SwiftPickerKit.git",
         "path": "Skills/swift-picker-kit",
-        "ref": "0.15.2"
+        "ref": "0.16.0"
       },
       "description": "SwiftPickerKit Swift API reference for terminal-based interactive pickers"
     },
