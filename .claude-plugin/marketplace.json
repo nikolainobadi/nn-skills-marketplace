@@ -12,7 +12,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/NnShellKit.git",
         "path": "Skills/nn-shell-kit",
-        "ref": "2.5.1"
+        "ref": "2.5.2"
       },
       "description": "NnShellKit Swift API reference for shell command execution from Swift with protocol-based design, timeout support, and MockShell testing utilities."
     },
