@@ -62,7 +62,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/NnSwiftUIKit.git",
         "path": "Skills/nn-swift-ui-kit",
-        "ref": "5.0.0"
+        "ref": "5.0.1"
       },
       "description": "NnSwiftUIKit Swift API reference — reusable SwiftUI components, error handling, font system, and view modifiers for iOS/macOS/watchOS."
     },
