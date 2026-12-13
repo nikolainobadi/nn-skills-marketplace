@@ -72,7 +72,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/NnCredentialKit.git",
         "path": "Skills/nn-credential-kit",
-        "ref": "3.3.2"
+        "ref": "4.0.0"
       },
       "description": "NnCredentialKit Swift API reference for iOS authentication workflows with Firebase integration"
     },
