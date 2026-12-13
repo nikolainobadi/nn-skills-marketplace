@@ -1,0 +1,19 @@
+{
+  "name" : "nn-skills-marketplace",
+  "plugins" : [
+    {
+      "name": "nnex",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nikolainobadi/nnex-releases.git",
+        "path": "Skills/nnex",
+        "ref": "0.9.1"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

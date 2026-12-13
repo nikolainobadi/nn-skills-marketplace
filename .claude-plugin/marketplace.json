@@ -155,6 +155,16 @@
         "ref": "0.3.1"
       },
       "description": "Reference for running the nngit CLI, covering each command's arguments and flags, the questions it asks and the flags that answer them, what it changes in git and on GitHub, and when it stops. Use when running, choosing, or troubleshooting an nngit command."
+    },
+    {
+      "name": "nnex",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nikolainobadi/nnex-releases.git",
+        "path": "Skills/nnex",
+        "ref": "0.9.1"
+      },
+      "description": "Reference for running the nnex CLI, which ships Swift tools, libraries, skill plugins, and macOS and iOS apps as GitHub releases, and installs local builds. Use when running, choosing, or troubleshooting an nnex command, or editing its .nnex/nnex.json config."
     }
   ]
 }
