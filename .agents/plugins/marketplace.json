@@ -7,7 +7,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/nnex-releases.git",
         "path": "Skills/nnex",
-        "ref": "0.9.1"
+        "ref": "0.10.0"
       },
       "policy": {
         "installation": "AVAILABLE",
