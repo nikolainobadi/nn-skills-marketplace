@@ -91,7 +91,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/MCPServerKit.git",
         "path": "Skills/mcp-server-kit",
-        "ref": "1.0.0"
+        "ref": "1.0.1"
       },
       "policy": {
         "installation": "AVAILABLE",
