@@ -35,7 +35,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/NnSwiftUIKit.git",
         "path": "Skills/nn-swift-ui-kit",
-        "ref": "5.0.1"
+        "ref": "5.1.0"
       },
       "policy": {
         "installation": "AVAILABLE",
