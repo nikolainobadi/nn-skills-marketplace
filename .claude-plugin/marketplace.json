@@ -165,6 +165,16 @@
         "ref": "0.11.0"
       },
       "description": "Reference for running the nnex CLI, which ships Swift tools, libraries, skill plugins, and macOS and iOS apps as GitHub releases, and installs local builds. Use when running, choosing, or troubleshooting an nnex command, or editing its .nnex/nnex.json config."
+    },
+    {
+      "name": "nnci",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nikolainobadi/nnci-releases.git",
+        "path": "Skills/nnci",
+        "ref": "0.1.0"
+      },
+      "description": "Reference for running the nnci CLI, which runs an Xcode project's or Swift package's saved test jobs and reports what failed. Use when running, choosing, or troubleshooting an nnci command, reading its results.json, or editing its .nnci/nnci.json config."
     }
   ]
 }
