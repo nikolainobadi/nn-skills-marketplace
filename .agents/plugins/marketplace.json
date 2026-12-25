@@ -119,7 +119,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/nnci-releases.git",
         "path": "Skills/nnci",
-        "ref": "0.1.0"
+        "ref": "0.2.0"
       },
       "policy": {
         "installation": "AVAILABLE",

@@ -172,7 +172,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/nnci-releases.git",
         "path": "Skills/nnci",
-        "ref": "0.1.0"
+        "ref": "0.2.0"
       },
       "description": "Reference for running the nnci CLI, which runs an Xcode project's or Swift package's saved test jobs and reports what failed. Use when running, choosing, or troubleshooting an nnci command, reading its results.json, or editing its .nnci/nnci.json config."
     }
