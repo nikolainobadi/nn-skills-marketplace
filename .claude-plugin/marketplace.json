@@ -112,7 +112,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/NnTestKit.git",
         "path": "Skills/nn-test-kit",
-        "ref": "2.3.2"
+        "ref": "2.4.0"
       },
       "description": "NnTestKit testing plugin — NnTestKit API reference and NnTestKit leak-tracking conventions."
     },
