@@ -92,7 +92,7 @@
         "source": "git-subdir",
         "url": "https://github.com/nikolainobadi/NnGoogleAdsKit.git",
         "path": "Skills/nn-google-ads-kit",
-        "ref": "0.9.2"
+        "ref": "0.9.3"
       },
       "description": "NnGoogleAdsKit Swift API reference for Google App Open Ads integration in SwiftUI."
     },
